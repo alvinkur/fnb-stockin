@@ -1,0 +1,26 @@
+[project]
+name = "fnb-forecast-api"
+version = "0.1.0"
+description = "FastAPI service for the F&B traffic forecasting website (LightGBM pipeline from Droomaa/fnb-forecasting)."
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "pandas>=2.2",
+  "numpy>=1.26",
+  "lightgbm>=4.5",
+]
+
+[dependency-groups]
+# only needed for train.py (uv sync --group train)
+train = [
+    "scikit-learn>=1.5",
+    "prophet>=1.6.0",
+    "holidays>=0.111",
+]
+dev = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "pytest>=8",
+    "seaborn>=0.13.2",
+]

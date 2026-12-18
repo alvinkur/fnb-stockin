@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --color-ink: #1c1b1b;
+  --color-charcoal: #231f20;
+  --color-steel: #606060;
+  --color-paper: #efefef;
+  --color-cloud: #f7f8f9;
+  --color-line: #e6e6e6;
+
+  --color-ink-700: #3d3a3b;
+  --color-ink-600: #4f4c4d;
+  --color-ink-400: #8a8a8a;
+  --color-ink-300: #b8b8b8;
+  --color-ink-200: #e0e0e0;
+  --color-ink-100: #ececec;
+  --color-ink-50: #f7f7f7;
+
+  --color-cc-blue: #0f766e;
+  --color-cc-blue-700: #115e59;
+  --color-cc-blue-tint: #ccfbf1;
+  --color-cc-blue-soft: #ecfdf8;
+  --color-mint: #c9f7e6;
+  --color-teal: #14b8a6;
+  --color-teal-soft: #5eead4;
+  --color-cc-coral: #fa7267;
+  --color-cc-coral-700: #e85c50;
+  --color-cc-coral-100: #ffe6e3;
+  --color-cc-green: #1e574d;
+  --color-cc-green-700: #16463d;
+  --color-cc-green-tint: #def1e7;
+
+  --color-risk-danger: #b42318;
+  --color-risk-danger-bg: #ffe6e3;
+  --color-risk-warn: #8a5a00;
+  --color-risk-warn-bg: #fff2d9;
+  --color-risk-ok: #1e574d;
+  --color-risk-ok-bg: #def1e7;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  background-color: #eef0ee;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+}
+
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+select option {
+  background: #ffffff;
+  color: var(--color-charcoal);
+}
+
+::selection {
+  background: var(--color-cc-blue-tint);
+}
+
+.hero-bg {
+  background:
+    radial-gradient(720px 340px at 50% -6%, rgba(45, 212, 191, 0.14), transparent 65%),
+    radial-gradient(520px 300px at 92% 18%, rgba(94, 234, 212, 0.10), transparent 65%),
+    radial-gradient(520px 300px at 8% 22%, rgba(59, 97, 182, 0.05), transparent 70%),
+    linear-gradient(180deg, #fafbfa 0%, #ffffff 100%);
+}
+
+.glass {
+  background: #ffffff;
+  border: 1px solid var(--color-line);
+  box-shadow: 0 1px 2px rgba(35, 31, 32, 0.04), 0 12px 32px rgba(35, 31, 32, 0.06);
+}

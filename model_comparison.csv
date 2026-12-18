@@ -1,0 +1,10 @@
+,type,MAE,RMSE,WAPE_%,Bias_%,accuracy,macro_F1
+lightgbm,ML (boosting),6.586,8.55,26.874,2.735,0.565,0.556
+lightgbm_holiday,ML (boosting),6.592,8.554,26.896,2.93,0.569,0.559
+random_forest,ML (bagging),6.785,8.834,27.684,2.13,0.536,0.527
+prophet,Statistical,8.07,10.403,32.929,2.541,0.54,0.529
+prophet_weekly,Statistical,8.409,10.742,34.311,4.457,0.523,0.509
+heatmap_x_level,Baseline,8.41,10.879,34.316,2.129,0.536,0.523
+mean_4w,Baseline,8.666,11.215,35.362,-4.567,0.527,0.517
+heatmap,Baseline,10.133,13.655,41.348,-35.727,0.549,0.539
+last_week,Baseline,10.718,13.871,43.735,-0.395,0.482,0.468

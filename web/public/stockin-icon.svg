@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- StockIn — bread loaf + rising stock trend -->
+  <path d="M100 388 H412 Q456 388 456 344 V278 C456 200 386 146 256 146 C126 146 56 200 56 278 V344 Q56 388 100 388 Z" fill="#0f766e"/>
+  <g stroke="#ffffff" stroke-width="32" stroke-linecap="round">
+    <line x1="160" y1="298" x2="190" y2="268"/>
+    <line x1="236" y1="298" x2="286" y2="248"/>
+    <line x1="312" y1="298" x2="372" y2="238"/>
+  </g>
+  <path d="M402 204 L389 253 L353 217 Z" fill="#5eead4" stroke="#5eead4" stroke-width="6" stroke-linejoin="round"/>
+</svg>

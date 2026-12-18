@@ -1,0 +1,7 @@
+# Runtime only. Install with: uv sync   (or: pip install -r requirements.txt)
+# Training (train.py) also needs: uv sync --group train
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pandas>=2.2
+numpy>=1.26
+lightgbm>=4.5
